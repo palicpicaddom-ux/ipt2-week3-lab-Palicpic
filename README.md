@@ -1,5 +1,5 @@
  IPT 2 Week 3 Lab — Mini User Directory
-Name: Tommonggao Rizel
+Name: Palicpic Rodel 
 Section: BSIT 3-B
 
 Part 3 Test Results
